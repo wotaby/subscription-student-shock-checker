@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学割終了ショック＆サブスク自動更新 防衛チェッカー</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>卒業・新生活「学割終了ショック」防衛チェッカー</h1>
+<p class="badge">参考目安（2026年12月時点）— 全金額は手入力で上書きできます</p></header>
+<main>
+<section><h2>1. あなたの状況</h2>
+<label>現在のステータス<select id="status"><option value="student">大学生・院生</option><option value="graduating">卒業予定（今年度）</option><option value="worker">社会人</option></select></label>
+<label><input id="uni" type="checkbox"> 大学の無料ライセンス（Office等）がある</label></section>
+<section><h2>2. 契約中のサブスク</h2><div id="services"></div></section>
+<section><h2>3. 試算結果</h2><div id="summary"></div></section>
+<section><h2>4. トラップ自動アラート</h2><div id="alerts"></div></section>
+<section><h2>5. 解約・プラン変更チェックリスト</h2><pre id="checklist"></pre><button id="copy" type="button">ワンクリックコピー</button></section>
+</main>
+<footer><p>免責事項: 各社料金・条件は2026年12月時点の参考目安であり、実際の請求額・解約条件は必ず各サービスの公式アカウント管理画面でご確認ください。法的助言ではありません。トラブル時は消費者ホットライン188へ。</p>
+<button id="reset" type="button">入力をリセット</button></footer>
+<script src="app.js"></script>
+</body>
+</html>
